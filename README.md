@@ -41,29 +41,33 @@ The project included environment setup, dataset preparation, annotation conversi
 
 ------------------------------------------------------------------------
 
-## Showcase {#showcase}
+## Showcase video frame detection
 
-### Demo Frame Detection
+<img width="2048" height="1024" alt="image" src="https://github.com/user-attachments/assets/f7d7812e-330e-4760-aed2-a4c0d23ac2ab" />
+<img width="2048" height="1024" alt="image" src="https://github.com/user-attachments/assets/0379eb4a-30a4-4d4a-b376-b8f8447c4da2" />
+<img width="2048" height="1024" alt="image" src="https://github.com/user-attachments/assets/b7196160-36a0-4ca8-bee4-5dfb61dec326" />
+<img width="2048" height="1024" alt="image" src="https://github.com/user-attachments/assets/1feef1e6-fdef-4505-8327-8cda4e2557f7" />
+<img width="2048" height="1024" alt="image" src="https://github.com/user-attachments/assets/796a7486-e866-460c-99c0-2b679a573247" />
+<img width="2048" height="1024" alt="image" src="https://github.com/user-attachments/assets/c6e3a46e-e1d9-4683-a2d6-c8a7171a377c" />
+<img width="2048" height="1024" alt="image" src="https://github.com/user-attachments/assets/0c475e7e-90e9-445a-a674-ddd14aa60e6b" />
+<img width="2048" height="1024" alt="image" src="https://github.com/user-attachments/assets/ef836fd4-ddef-4a19-8248-645bec1e41b2" />
 
-<p align="center">
+### Demo video Frame Detection
 
-![](images/clipboard-293144131.png)
-
-![](images/clipboard-3249832780.png)
-
-![](images/clipboard-1759950726.png)
-
-</p>
+<img width="2048" height="1024" alt="image" src="https://github.com/user-attachments/assets/1e05540e-f59b-4f94-b154-0652250b65f4" />
+<img width="2048" height="1024" alt="image" src="https://github.com/user-attachments/assets/93e8c980-5b88-44f8-9568-b966bf0c5154" />
+<img width="2048" height="1024" alt="image" src="https://github.com/user-attachments/assets/2cc41c48-1da8-4057-bc3d-2d6f062fc162" />
+<img width="2048" height="1024" alt="image" src="https://github.com/user-attachments/assets/1d7fcc8a-6fd2-46d3-a831-cbe2a6d1cdf8" />
+<img width="2048" height="1024" alt="image" src="https://github.com/user-attachments/assets/56091b02-4d17-4fa0-9fd3-8615863a06f3" />
 
 ### some of the Cropped Detected Objects by the model
 
-|  |  |  |
-|----|----|----|
-| ![](images/clipboard-1359450859.png) | ![](images/clipboard-1723977825.png) | ![](images/clipboard-2622016088.png) |
+<img width="1222" height="728" alt="image" src="https://github.com/user-attachments/assets/e57adbb1-56a7-455b-91f5-932f41808b04" />
+<img width="356" height="286" alt="image" src="https://github.com/user-attachments/assets/1de2aa6c-ea94-43fc-b2f8-16aa73044e7a" />
 
 ------------------------------------------------------------------------
 
-## Main Features {#main-features}
+## Main Features
 
 -   Trained a YOLOv7 object detector using the Cityscapes dataset.
 -   Converted Cityscapes annotations into COCO format and then YOLO label format.
