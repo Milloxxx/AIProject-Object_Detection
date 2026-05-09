@@ -191,30 +191,6 @@ We provide web interface to test the model. You can use the following command to
     
     <br>
     
-    <table align="center" border="0">
-        <tr>
-        <td colspan="4" style="text-align: center; font-size: 14px;"><b>Performance of Cropping & Super Resolution<b></td>
-        </tr>
-        <tr>
-        <td width="25%" style="text-align: center; font-size: 14px;"><b>Crop<b></td>
-        <td width="25%" style="text-align: center; font-size: 14px;"><b>Crop & SR 4x<b></td>
-        <td width="25%" style="text-align: center; font-size: 14px;"><b>Crop<b></td>
-        <td width="25%" style="text-align: center; font-size: 14px;"><b>Crop & SR 4x<b></td>
-        </tr>
-        <tr>
-        <td width="25%"><img width="180" height="180" src="imgs/sr/bonn_000004_000019_leftImg8bit_bicycle_1_org.jpg"></td>
-        <td width="25%"><img width="180" height="180" src="imgs/sr/bonn_000004_000019_leftImg8bit_bicycle_1_sr.jpg"></td>
-        <td width="25%"><img width="180" height="180" src="imgs/sr/bonn_000004_000019_leftImg8bit_car_8_org.jpg"></td>
-        <td width="25%"><img width="180" height="180" src="imgs/sr/bonn_000004_000019_leftImg8bit_car_8_sr.jpg"></td>
-        </tr>
-        <tr>
-        <td width="25%"><img width="180" height="180" src="imgs/sr/bonn_000004_000019_leftImg8bit_motorcycle_0_org.jpg"></td>
-        <td width="25%"><img width="180" height="180" src="imgs/sr/bonn_000004_000019_leftImg8bit_motorcycle_0_sr.jpg"></td>
-        <td width="25%"><img width="180" height="180" src="imgs/sr/bonn_000004_000019_leftImg8bit_car_10_org.jpg"></td>
-        <td width="25%"><img width="180" height="180" src="imgs/sr/bonn_000004_000019_leftImg8bit_car_10_sr.jpg"></td>
-        </tr>
-    </table>
-    
     If you want to test super resolution only, you can use `utils/custom_features.py` at `yolov7/` to do super resolution. If the width or height is larger than 150px, it will be resized to 150px and keep the aspect ratio first, then do super resolution.
     ```
     $ python utils/custom_features.py \
